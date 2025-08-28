@@ -14,6 +14,7 @@ import com.dantsu.escposprinter.exceptions.EscPosEncodingException;
 import com.dantsu.escposprinter.exceptions.EscPosParserException;
 
 import java.lang.ref.WeakReference;
+import java.nio.charset.Charset;
 
 public abstract class AsyncEscPosPrint extends AsyncTask<AsyncEscPosPrinter, Integer, AsyncEscPosPrint.PrinterStatus> {
     public final static int FINISH_SUCCESS = 1;
@@ -63,7 +64,8 @@ public abstract class AsyncEscPosPrint extends AsyncTask<AsyncEscPosPrinter, Int
                     printerData.getPrinterDpi(),
                     printerData.getPrinterWidthMM(),
                     printerData.getPrinterNbrCharactersPerLine(),
-                    new EscPosCharsetEncoding("windows-1252", 16)
+                    //new EscPosCharsetEncoding("windows-1252", 16)
+                    new EscPosCharsetEncoding("GBK", -1)
             );
 
             // printer.useEscAsteriskCommand(true);

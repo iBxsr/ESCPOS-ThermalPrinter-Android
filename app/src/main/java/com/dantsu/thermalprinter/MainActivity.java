@@ -273,21 +273,22 @@ public class MainActivity extends AppCompatActivity {
         return printer.addTextToPrint(
             "[C]<img>" + PrinterTextParserImg.bitmapToHexadecimalString(printer, this.getApplicationContext().getResources().getDrawableForDensity(R.drawable.logo, DisplayMetrics.DENSITY_MEDIUM)) + "</img>\n" +
                 "[L]\n" +
+                "[C]<u><font size='big'>中文测试#¥%@！～&*%《》</font></u>\n" +
                 "[C]<u><font size='big'>ORDER N°045</font></u>\n" +
                 "[L]\n" +
                 "[C]<u type='double'>" + format.format(new Date()) + "</u>\n" +
                 "[C]\n" +
                 "[C]================================\n" +
                 "[L]\n" +
-                "[L]<b>BEAUTIFUL SHIRT</b>[R]9.99€\n" +
-                "[L]  + Size : S\n" +
+                "[L]<b>BEAUTIFUL SHIRT</b>[R]9.99\n" +
+                "[L]Size : S[R]\n" +
                 "[L]\n" +
-                "[L]<b>AWESOME HAT</b>[R]24.99€\n" +
-                "[L]  + Size : 57/58\n" +
+                "[L]<b>AWESOME HAT</b>[R]24.99\n" +
+                "[L]Size : 57/58[R]\n" +
                 "[L]\n" +
                 "[C]--------------------------------\n" +
-                "[R]TOTAL PRICE :[R]34.98€\n" +
-                "[R]TAX :[R]4.23€\n" +
+                "[L]TOTAL PRICE :[R]34.98\n" +
+                "[L]TAX :[R]4.23\n" +
                 "[L]\n" +
                 "[C]================================\n" +
                 "[L]\n" +

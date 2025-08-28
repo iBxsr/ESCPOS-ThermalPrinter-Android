@@ -466,7 +466,11 @@ public class EscPosPrinterCommands {
 
         try {
             byte[] textBytes = text.getBytes(this.charsetEncoding.getName());
-            this.printerConnection.write(this.charsetEncoding.getCommand());
+
+            byte[] charsetCommand = this.charsetEncoding.getCommand();
+            if (null != charsetCommand && 0 != charsetCommand.length) {
+                this.printerConnection.write(charsetCommand);
+            }
             //this.printerConnection.write(EscPosPrinterCommands.TEXT_FONT_A);
 
 
